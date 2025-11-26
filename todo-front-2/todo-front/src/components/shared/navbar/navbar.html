@@ -1,0 +1,27 @@
+<div>
+@if(usernameSignal().length > 0){
+    <h3>Welcome, {{usernameSignal()}}</h3>
+}
+
+    <ul>
+        <li><a routerLink="/">Home</a></li>
+
+        @if(!isLoggedNavbar()){
+            <li><a routerLink="/register">Register</a></li>
+            <li><a routerLink="/login">Login</a></li>
+        }
+
+        @if(isLoggedNavbar()){
+            <li><a routerLink="/update-password">Update Password</a></li>
+            <li><a routerLink="/profile">Profile</a></li>
+            <li><a routerLink="/todos">Todos</a></li>
+        }
+
+        @if(isAdminNavbar()){
+            <li><a routerLink="/admin">Admin</a></li>
+        }
+    </ul>
+    @if(isLoggedNavbar()){
+        <button (click)="logout()">logout</button>
+    }
+</div>

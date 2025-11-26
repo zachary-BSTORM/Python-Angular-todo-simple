@@ -1,0 +1,25 @@
+<h1>Register</h1>
+
+
+<form [formGroup]="registerForm" (ngSubmit)="register()">
+    <div>
+        <label for="email">Email</label>
+        <br>
+        <input type="text" formControlName="email">
+    </div>
+
+    <div>
+        <label for="username">Username</label>
+        <br>
+        <input type="text" formControlName="username">
+    </div>
+
+    <div>
+        <label for="password">Password</label>
+        <br>
+        <input type="text" formControlName="password">
+    </div>
+
+    <button type="submit">Register</button>
+
+</form>

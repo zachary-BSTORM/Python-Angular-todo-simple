@@ -1,0 +1,17 @@
+<h1>Update User Information</h1>
+
+<form [formGroup]="updateInfoForm" (ngSubmit)="updateUserInfo()">
+    <div>
+        <label for="email">Email</label>
+        <br>
+        <input type="text" formControlName="email">
+    </div>
+
+        <div>
+        <label for="username">Username</label>
+        <br>
+        <input type="text" formControlName="username">
+    </div>
+
+    <button type="submit">update Info</button>
+</form>

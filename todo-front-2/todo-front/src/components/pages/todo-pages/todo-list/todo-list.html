@@ -1,0 +1,19 @@
+<h1>Todos</h1>
+
+<a routerLink="/todos/create">Create Todo</a>
+<ul>
+
+    @for(t of todos;track t){
+        <li>
+            <p>Title : {{t.title}}</p>
+            <p>Description : {{t.description}}</p>
+            <p>Completed : {{t.completed}}</p>
+
+            @if(t.user_id){
+                <p>User ID : {{t.user_id}}</p>
+            }
+            <button (click)="navigateToDetail(t.id)">Details</button>
+        </li>
+    }
+
+</ul>

@@ -1,0 +1,18 @@
+<h1>Create Todo</h1>
+
+<form [formGroup]="newTodoForm" (ngSubmit)="addTodo()">
+
+    <div>
+        <label for="title">Title</label>
+        <br>
+        <input type="text" formControlName="title">
+    </div>
+
+        <div>
+        <label for="description">Description</label>
+        <br>
+        <input type="text" formControlName="description">
+    </div>
+
+    <button type="submit">Add Todo</button>
+</form>

@@ -1,0 +1,11 @@
+<h1>User list</h1>
+
+@for(u of users;track u){
+<div>
+    <h5>Id : {{u.id}}</h5>
+    <p>User : {{ u.username }} - {{ u.email }}</p>
+    <p>Role : {{ u.role }}</p>
+    <button (click)="navigateToUpdateUser(u.id,u.role)">Update user</button>
+    <button (click)="deleteUser(u.id)">Delete user</button>
+</div>
+}

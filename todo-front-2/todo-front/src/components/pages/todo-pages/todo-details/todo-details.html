@@ -1,0 +1,19 @@
+<h1>Todo Details</h1>
+
+@if(todo){
+    <div>
+
+        <h4>Title : {{todo.title}}</h4>
+        <p>Description : {{todo.description}}</p>
+
+        <p>Completed : {{todo.completed}}</p>
+
+        <p>todoId : {{todo.id}} </p>
+
+        @if(todo.user_id){
+           <p>userId : {{todo.user_id}} </p>
+        }
+
+        <button (click)="navigateToUpdateTodo()">update Todo</button>
+    </div>
+}

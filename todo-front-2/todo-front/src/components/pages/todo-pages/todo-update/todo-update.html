@@ -1,0 +1,25 @@
+<h1>Update Todo</h1>
+
+<form [formGroup]="updateTodoForm" (ngSubmit)="updateTodo()">
+
+    <div>
+        <label for="">Title</label>
+        <br>
+        <input type="text" formControlName="title">
+    </div>
+
+    <div>
+        <label for="">Description</label>
+        <br>
+        <input type="text" formControlName="description">
+    </div>
+
+    <div>
+        <label for="">Completed</label>
+        <br>
+        <input type="checkbox" formControlName="completed">
+    </div>
+
+    <button type="submit">Update</button>
+    <button (click)="deleteTodo()">Delete</button>
+</form>
